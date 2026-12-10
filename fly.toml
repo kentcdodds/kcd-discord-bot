@@ -4,7 +4,7 @@
 #
 
 app = "kcd-discord-bot-v2"
-primary_region = "dfw"
+primary_region = "sjc"
 kill_signal = "SIGINT"
 kill_timeout = "5s"
 
